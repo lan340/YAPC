@@ -1,0 +1,8 @@
+[Flatpak Ref]
+Name=com.yapc.app
+Branch=stable
+Title=YAPC
+Url=https://lan340.github.io/YAPC/repo/
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo
+IsRuntime=false
+GPGKey=mDMEawVLZxYJKwYBBAHaRw8BAQdAubUVCR6AjE/3+jUpMRMmD8lhgOKmFeUjxXdYnCjEFCW0EllBUEMgRmxhdHBhayA8Li4uPoiQBBMWCgA4FiEEHqHPqHzjZD+MVs/BQ9ilVSIqFx0FAmsFS2cCGwMFCwkIBwIGFQoJCAsCBBYCAwECHgECF4AACgkQQ9ilVSIqFx1eVwD/Vr+I2hiMewmOpjloTSPMtbUGY0t4EwnChatvfh59WI4A+wcKI+qwaq4wcj0zL1SJIi3xiDUBOWTWUQvSqhxrxwcN
